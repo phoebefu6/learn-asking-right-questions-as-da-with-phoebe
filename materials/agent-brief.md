@@ -69,7 +69,7 @@ paragraph, or drop a component to fit. One `.tryrow` micro-try per page, as on t
   "level 0" (five levels, Initial/Ad hoc to Optimized), no McKinsey translator headcount, no ICE
   "the method is averaging" (say some teams multiply, some average, write down which), and the
   Mom Test quote only in its verified wording.
-- NEVER "draw" or "draws"; say the mechanism ("decided by row order", "arbitrary").
+- Describe chance in plain words; say the mechanism ("decided by row order", "arbitrary").
 - Default to the English word. A Chinese term that is genuinely a name carries its English in
   brackets right after it, every occurrence. None is expected on these pages.
 - No cross mark (✕, ✗, ×) as a bullet or label anywhere; a bad example is labelled in words.
